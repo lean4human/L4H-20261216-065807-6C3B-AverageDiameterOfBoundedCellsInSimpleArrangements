@@ -1,0 +1,95 @@
+{
+  "clauses": [
+    {
+      "excerpt": "simple arrangement",
+      "id": "simple",
+      "lean_fragment": "simple605 a b",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "hyperplanes in dimension",
+      "id": "dimension",
+      "lean_fragment": "∀ (a : Forms605 d n) (b : Fin n → ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "average diameter of a bounded cell",
+      "id": "mean",
+      "lean_fragment": "∑ s ∈ cells605 a b, (diam605 (region605 a b s) : ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is not greater than $ d $",
+      "id": "bound",
+      "lean_fragment": "avg605 a b ≤ (d : ℝ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-caa66ca51c5f53d13a6850ebda9c06a8ce1f047a",
+  "reading": {
+    "en": {
+      "contribution": "This gives a sharp uniform bound in terms of dimension if true. The cubical construction on the same page approaches that value.",
+      "credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko stated this bound in Conjecture 2.1 of their article published online in 2007 and in print in 2008. Deza and Xie restate it as Conjecture 1.",
+      "motivation": "A single cell can have a long edge path. How much can such cells contribute to the mean when the arrangement also cuts out many small cells?",
+      "statement": "For a simple arrangement of $n\\ge d+1$ hyperplanes in $\\mathbb R^d$, $d\\ge1$, the mean graph diameter of its bounded cells is at most $d$.",
+      "title": "Average graph diameter of bounded cells in a simple arrangement"
+    },
+    "zh": {
+      "contribution": "若成立，这将给出按维数计算的最优统一上界。同页的立方体胞腔构造能逼近该值。",
+      "credit": "Antoine Deza、Tamás Terlaky 和 Yuriy Zinchenko 在 2007 年在线发表、2008 年刊印的论文中将此界列为猜想 2.1。Deza 和 Xie 将其重述为猜想 1。",
+      "motivation": "一个胞腔中可能需要很长的沿边路径。排列也会切出许多小胞腔，长路径对总体平均值的影响有多大？",
+      "statement": "设 $d\\ge1$，在 $\\mathbb R^d$ 中有 $n\\ge d+1$ 个超平面组成简单排列。所有有界胞腔的图直径的算术平均值至多为 $d$。",
+      "title": "简单超平面排列中有界胞腔的平均图直径"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-065807-6C3B-AverageDiameterOfBoundedCellsInSimpleArrangements",
+  "review_scope": {
+    "boundary_cases": "For n = d+1 the only bounded cell is a simplex of diameter one. In dimension one each bounded interval has diameter one.",
+    "correspondence": {
+      "conclusion": "For a simple arrangement of $n\\ge d+1$ hyperplanes in $\\mathbb R^d$, $d\\ge1$, the mean graph diameter of its bounded cells is at most $d$.",
+      "correspondence": "An inequality for every arrangement is equivalent to the inequality for the maximum. The sum runs over each bounded chamber exactly once.",
+      "definitions": "Linear forms and thresholds specify affine hyperplanes. Sign vectors give intersections of open halfspaces. A nonempty intersection is convex, and different sign vectors cannot belong to one component. Interpolation toward a strict witness approximates every point satisfying the weak inequalities. Thus the weak region is the closure. A common coordinate bound expresses boundedness. In a convex set a nonextreme point is the midpoint of a shorter nondegenerate segment. Two distinct extreme points are adjacent when an exposed face equals their segment. The zero functional admits the whole interval in dimension one. A bounded full-dimensional polytope has a finite connected edge graph, so the least natural path bound exists. The number of bounded cells is positive by the binomial count.",
+      "hypotheses": "In real affine space take nonzero normals. Every choice of $d$ hyperplanes meets at a unique point and no $d+1$ meet. Count closures of bounded components of the complement. Cell diameter counts edges on a shortest path, maximized over pairs of vertices. Give all bounded cells equal weight.",
+      "reviewer": "site-review-kN-ZXqHKJkIFPJSy7nxS4Dzey2JndsdbUpAi39iyhOU",
+      "scope": "For n = d+1 the only bounded cell is a simplex of diameter one. In dimension one each bounded interval has diameter one.",
+      "source_statement": "For a simple arrangement of $n\\ge d+1$ hyperplanes in $\\mathbb R^d$, $d\\ge1$, the mean graph diameter of its bounded cells is at most $d$."
+    },
+    "dependencies": "Real linear maps, sign vectors and finite sets. The cell graphs are finite and connected. A vertex is determined by d active planes, so the possible diameters and hence the possible means at fixed d and n form a finite set.",
+    "domains": "Real arrangements of n hyperplanes in positive dimension d with n at least d+1.",
+    "nonvacuity": "For distinct parameters t, setting the polynomial with coordinate coefficients of degrees zero to d-1 equal to t raised to d gives an arrangement by Vandermonde interpolation and the root bound.",
+    "preparer": "site-publication-caa66ca51c5f53d13a6850ebda9c06a8ce1f047a",
+    "reviewer": "site-review-kN-ZXqHKJkIFPJSy7nxS4Dzey2JndsdbUpAi39iyhOU",
+    "source_sha256": "07148e8db08e03bde699c74d1d92dddd3ad6b629f6219ff5629e92ba988ff623",
+    "target_digest": "da09fe161575c819cd26eede20c3dc099e9ffad6254c682ab79540c66416392f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Antoine Deza",
+      "Tamás Terlaky",
+      "Yuriy Zinchenko"
+    ],
+    "locator": "Open Problem Garden, node 605, Conjecture",
+    "path": "README.md",
+    "prior_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko stated this bound in Conjecture 2.1 of their article published online in 2007 and in print in 2008. Deza and Xie restate it as Conjecture 1.",
+    "revision": "caa66ca51c5f53d13a6850ebda9c06a8ce1f047a",
+    "sha256": "07148e8db08e03bde699c74d1d92dddd3ad6b629f6219ff5629e92ba988ff623"
+  },
+  "source_digest": "07148e8db08e03bde699c74d1d92dddd3ad6b629f6219ff5629e92ba988ff623",
+  "sources": {
+    "README.md": {
+      "sha256": "07148e8db08e03bde699c74d1d92dddd3ad6b629f6219ff5629e92ba988ff623"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Nat.Choose.Basic\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Data.Fintype.Pi\nimport Mathlib.Data.Fintype.Powerset\nimport Mathlib.LinearAlgebra.Dimension.Finrank\nimport Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs\nimport Mathlib.Order.Lattice.Nat\n\nabbrev E605 (d : ℕ) := Fin d → ℝ\nabbrev Forms605 (d n : ℕ) := Fin n → (E605 d →ₗ[ℝ] ℝ)\n\ndef simple605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) : Prop :=\n  (∀ i, a i ≠ 0) ∧\n  (∀ T : Finset (Fin n), T.card = d → ∃! x : E605 d, ∀ i ∈ T, a i x = b i) ∧\n  (∀ T : Finset (Fin n), T.card = d+1 → ¬ ∃ x : E605 d, ∀ i ∈ T, a i x = b i)\n\ndef region605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ)\n    (s : Fin n → Bool) : Set (E605 d) :=\n  {x | ∀ i, if s i then a i x ≤ b i else b i ≤ a i x}\n\ndef bounded605 {d : ℕ} (P : Set (E605 d)) : Prop :=\n  ∃ r : ℝ, ∀ x ∈ P, ∀ j, |x j| ≤ r\n\nnoncomputable def cells605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) :\n    Finset (Fin n → Bool) := by\n  classical\n  exact Finset.univ.filter fun s =>\n    (∃ x : E605 d, ∀ i, if s i then a i x < b i else b i < a i x) ∧\n    bounded605 (region605 a b s)\n\ndef vertex605 {d : ℕ} (P : Set (E605 d)) (x : E605 d) : Prop :=\n  x ∈ P ∧ ∀ y ∈ P, ∀ z ∈ P, x + x = y + z → y = z\n\ndef edge605 {d : ℕ} (P : Set (E605 d)) (x y : E605 d) : Prop :=\n  x ≠ y ∧ ∃ L : E605 d →ₗ[ℝ] ℝ, L y = L x ∧\n    (∀ z ∈ P, L z ≤ L x) ∧\n    ∀ z ∈ P, L z = L x → ∃ t : ℝ, 0 ≤ t ∧ t ≤ 1 ∧ z = (1 - t) • x + t • y\n\nnoncomputable def diam605 {d : ℕ} (P : Set (E605 d)) : ℕ :=\n  sInf {k : ℕ | ∀ x y, vertex605 P x → vertex605 P y →\n    ∃ r : ℕ, r ≤ k ∧ ∃ w : ℕ → E605 d, w 0 = x ∧ w r = y ∧\n      (∀ j ≤ r, vertex605 P (w j)) ∧ ∀ j < r, edge605 P (w j) (w (j+1))}\n\nnoncomputable def avg605 {d n : ℕ} (a : Forms605 d n) (b : Fin n → ℝ) : ℝ :=\n  (∑ s ∈ cells605 a b, (diam605 (region605 a b s) : ℝ)) / (cells605 a b).card\n\ndef wishpool_target_prop : Prop :=\n  ∀ d n : ℕ, 1 ≤ d → d+1 ≤ n →\n    ∀ (a : Forms605 d n) (b : Fin n → ℝ), simple605 a b → avg605 a b ≤ (d : ℝ)",
+    "state": "preparing",
+    "target_digest": "da09fe161575c819cd26eede20c3dc099e9ffad6254c682ab79540c66416392f"
+  },
+  "target_id": "proposition"
+}

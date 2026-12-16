@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Two points on the line enclose one interval of diameter one.",
+      "clause": "simple",
+      "conclusion": "The least common path bound gives graph diameter. DTZ Conjecture 2.1 states the nonstrict mean bound.",
+      "definitions": "Each set of d planes has a unique simultaneous solution and no extra plane passes through it.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All positive dimensions and all sizes exceeding the dimension are included.",
+      "scope_and_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko stated this bound in Conjecture 2.1 of their article published online in 2007 and in print in 2008. Deza and Xie restate it as Conjecture 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two points on the line enclose one interval of diameter one.",
+      "clause": "dimension",
+      "conclusion": "The least common path bound gives graph diameter. DTZ Conjecture 2.1 states the nonstrict mean bound.",
+      "definitions": "The normals act on real coordinate vectors indexed by the dimension.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All positive dimensions and all sizes exceeding the dimension are included.",
+      "scope_and_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko stated this bound in Conjecture 2.1 of their article published online in 2007 and in print in 2008. Deza and Xie restate it as Conjecture 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two points on the line enclose one interval of diameter one.",
+      "clause": "mean",
+      "conclusion": "The least common path bound gives graph diameter. DTZ Conjecture 2.1 states the nonstrict mean bound.",
+      "definitions": "The finite sum weights each bounded sign pattern exactly once.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All positive dimensions and all sizes exceeding the dimension are included.",
+      "scope_and_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko stated this bound in Conjecture 2.1 of their article published online in 2007 and in print in 2008. Deza and Xie restate it as Conjecture 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two points on the line enclose one interval of diameter one.",
+      "clause": "bound",
+      "conclusion": "The least common path bound gives graph diameter. DTZ Conjecture 2.1 states the nonstrict mean bound.",
+      "definitions": "The final comparison uses the dimension itself and permits equality.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All positive dimensions and all sizes exceeding the dimension are included.",
+      "scope_and_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko stated this bound in Conjecture 2.1 of their article published online in 2007 and in print in 2008. Deza and Xie restate it as Conjecture 1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1ac4156331bab8971c3e219daedaf3b261b7246f511cde000f0f69290bc254a8",
+  "repository": "lean4human/L4H-20261216-065807-6C3B-AverageDiameterOfBoundedCellsInSimpleArrangements",
+  "reviewer_operation": "site-review-kN-ZXqHKJkIFPJSy7nxS4Dzey2JndsdbUpAi39iyhOU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Strict sign witnesses pick full dimensional chambers and the closed inequalities give their closures by convex interpolation with the witness. Midpoint extremality identifies vertices and a supporting functional exposes each edge. The least common path bound gives graph diameter. DTZ Conjecture 2.1 states the nonstrict mean bound.",
+  "source_digest": "07148e8db08e03bde699c74d1d92dddd3ad6b629f6219ff5629e92ba988ff623",
+  "target_id": "proposition"
+}
