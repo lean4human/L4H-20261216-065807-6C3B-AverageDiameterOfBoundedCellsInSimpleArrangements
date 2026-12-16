@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065807-6C3B-AverageDiameterOfBoundedCellsInSimpleArrangements",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "da09fe161575c819cd26eede20c3dc099e9ffad6254c682ab79540c66416392f",
+      "source": {
+        "revision": "caa66ca51c5f53d13a6850ebda9c06a8ce1f047a",
+        "path": "README.md",
+        "sha256": "07148e8db08e03bde699c74d1d92dddd3ad6b629f6219ff5629e92ba988ff623",
+        "authors": [
+          "Antoine Deza",
+          "Tamás Terlaky",
+          "Yuriy Zinchenko"
+        ],
+        "locator": "Open Problem Garden, node 605, Conjecture",
+        "prior_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko stated this bound in Conjecture 2.1 of their article published online in 2007 and in print in 2008. Deza and Xie restate it as Conjecture 1."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a simple arrangement of $n\\ge d+1$ hyperplanes in $\\mathbb R^d$, $d\\ge1$, the mean graph diameter of its bounded cells is at most $d$.",
+          "title": "Average graph diameter of bounded cells in a simple arrangement",
+          "value": "This gives a sharp uniform bound in terms of dimension if true. The cubical construction on the same page approaches that value."
+        },
+        "zh": {
+          "statement": "设 $d\\ge1$，在 $\\mathbb R^d$ 中有 $n\\ge d+1$ 个超平面组成简单排列。所有有界胞腔的图直径的算术平均值至多为 $d$。",
+          "title": "简单超平面排列中有界胞腔的平均图直径",
+          "value": "若成立，这将给出按维数计算的最优统一上界。同页的立方体胞腔构造能逼近该值。"
+        }
+      }
+    }
+  }
 }
