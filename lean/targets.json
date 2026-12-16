@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "da09fe161575c819cd26eede20c3dc099e9ffad6254c682ab79540c66416392f",
-      "source": {
-        "revision": "caa66ca51c5f53d13a6850ebda9c06a8ce1f047a",
-        "path": "README.md",
-        "sha256": "07148e8db08e03bde699c74d1d92dddd3ad6b629f6219ff5629e92ba988ff623",
-        "authors": [
-          "Antoine Deza",
-          "Tamás Terlaky",
-          "Yuriy Zinchenko"
-        ],
-        "locator": "Open Problem Garden, node 605, Conjecture",
-        "prior_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko stated this bound in Conjecture 2.1 of their article published online in 2007 and in print in 2008. Deza and Xie restate it as Conjecture 1."
-      },
       "reading": {
         "en": {
           "statement": "For a simple arrangement of $n\\ge d+1$ hyperplanes in $\\mathbb R^d$, $d\\ge1$, the mean graph diameter of its bounded cells is at most $d$.",
@@ -37,7 +23,45 @@
           "title": "简单超平面排列中有界胞腔的平均图直径",
           "value": "若成立，这将给出按维数计算的最优统一上界。同页的立方体胞腔构造能逼近该值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For n = d+1 the only bounded cell is a simplex of diameter one. In dimension one each bounded interval has diameter one.",
+        "correspondence": {
+          "conclusion": "For a simple arrangement of $n\\ge d+1$ hyperplanes in $\\mathbb R^d$, $d\\ge1$, the mean graph diameter of its bounded cells is at most $d$.",
+          "correspondence": "An inequality for every arrangement is equivalent to the inequality for the maximum. The sum runs over each bounded chamber exactly once.",
+          "definitions": "Linear forms and thresholds specify affine hyperplanes. Sign vectors give intersections of open halfspaces. A nonempty intersection is convex, and different sign vectors cannot belong to one component. Interpolation toward a strict witness approximates every point satisfying the weak inequalities. Thus the weak region is the closure. A common coordinate bound expresses boundedness. In a convex set a nonextreme point is the midpoint of a shorter nondegenerate segment. Two distinct extreme points are adjacent when an exposed face equals their segment. The zero functional admits the whole interval in dimension one. A bounded full-dimensional polytope has a finite connected edge graph, so the least natural path bound exists. The number of bounded cells is positive by the binomial count.",
+          "hypotheses": "In real affine space take nonzero normals. Every choice of $d$ hyperplanes meets at a unique point and no $d+1$ meet. Count closures of bounded components of the complement. Cell diameter counts edges on a shortest path, maximized over pairs of vertices. Give all bounded cells equal weight.",
+          "reviewer": "site-review-kN-ZXqHKJkIFPJSy7nxS4Dzey2JndsdbUpAi39iyhOU",
+          "scope": "For n = d+1 the only bounded cell is a simplex of diameter one. In dimension one each bounded interval has diameter one.",
+          "source_statement": "For a simple arrangement of $n\\ge d+1$ hyperplanes in $\\mathbb R^d$, $d\\ge1$, the mean graph diameter of its bounded cells is at most $d$."
+        },
+        "dependencies": "Real linear maps, sign vectors and finite sets. The cell graphs are finite and connected. A vertex is determined by d active planes, so the possible diameters and hence the possible means at fixed d and n form a finite set.",
+        "domains": "Real arrangements of n hyperplanes in positive dimension d with n at least d+1.",
+        "evidence": {
+          "audit_sha256": "bdb2f20a290f28d4cc100a9b3fa91036470226ee6c196acf2ff7b950afaacb34",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1ac4156331bab8971c3e219daedaf3b261b7246f511cde000f0f69290bc254a8"
+        },
+        "nonvacuity": "For distinct parameters t, setting the polynomial with coordinate coefficients of degrees zero to d-1 equal to t raised to d gives an arrangement by Vandermonde interpolation and the root bound.",
+        "preparer": "site-publication-caa66ca51c5f53d13a6850ebda9c06a8ce1f047a",
+        "reviewer": "site-review-kN-ZXqHKJkIFPJSy7nxS4Dzey2JndsdbUpAi39iyhOU",
+        "source_sha256": "07148e8db08e03bde699c74d1d92dddd3ad6b629f6219ff5629e92ba988ff623",
+        "target_digest": "da09fe161575c819cd26eede20c3dc099e9ffad6254c682ab79540c66416392f"
+      },
+      "source": {
+        "authors": [
+          "Antoine Deza",
+          "Tamás Terlaky",
+          "Yuriy Zinchenko"
+        ],
+        "locator": "Open Problem Garden, node 605, Conjecture",
+        "path": "README.md",
+        "prior_credit": "Antoine Deza, Tamás Terlaky and Yuriy Zinchenko stated this bound in Conjecture 2.1 of their article published online in 2007 and in print in 2008. Deza and Xie restate it as Conjecture 1.",
+        "revision": "caa66ca51c5f53d13a6850ebda9c06a8ce1f047a",
+        "sha256": "07148e8db08e03bde699c74d1d92dddd3ad6b629f6219ff5629e92ba988ff623"
+      },
+      "state": "ready",
+      "target_digest": "da09fe161575c819cd26eede20c3dc099e9ffad6254c682ab79540c66416392f"
     }
   }
 }
